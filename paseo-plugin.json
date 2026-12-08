@@ -1,0 +1,23 @@
+{
+  "id": "zipper",
+  "media": [
+    "screenshots/1-boxes.png",
+    "screenshots/2-automations-overview.png",
+    "screenshots/3-automations-review.png",
+    "screenshots/4-in-use.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.20.1",
+    "app": ">=0.19.2"
+  },
+  "name": "Zipper",
+  "description": "Run Paseo agents and scheduled automations on Zipbox (zipbox.ai) VMs: create or adopt boxes, pause idle ones, wake them for runs. Independent community plugin; not affiliated with Zipbox.",
+  "build": [
+    [
+      "npm",
+      "ci",
+      "--omit=dev",
+      "--ignore-scripts"
+    ]
+  ]
+}
